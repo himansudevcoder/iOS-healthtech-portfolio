@@ -1,7 +1,7 @@
 // ✏️ Edit this file first: your links, copy and contact details live here.
 export const site = {
   name: "Himansu Naik",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://himansunaik.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://himansudev.in",
   title: "Himansu Naik | iOS Developer building health & longevity apps",
   description:
     "Himansu Naik is an iOS developer in Bhubaneswar, India, building simple, private SwiftUI apps for health, wellness and longevity. Explore his apps and iOS + health learnings.",
