@@ -1,0 +1,11 @@
+# Himansu Naik
+
+> Himansu Naik is an iOS developer in Bhubaneswar, India, building simple, private health, wellness and longevity apps with Swift, SwiftUI and SwiftData.
+
+## Pages
+- [About](/about): background, principles and FAQ
+- [Apps](/apps): App Store apps, upcoming apps and projects
+- [Articles](/articles): iOS and health-tech learnings (also on Substack)
+- [Contact](/contact): naikhimansu546@gmail.com
+- [Privacy Policy](/privacy)
+- [Terms & Conditions](/terms)
