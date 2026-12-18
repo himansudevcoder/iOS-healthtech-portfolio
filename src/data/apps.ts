@@ -7,7 +7,13 @@ import { site } from "./site";
 
 export type AppStatus = "published" | "upcoming" | "coming-soon";
 export type AppKind = "app-store" | "project";
-export type AppIcon = "water" | "pill" | "vitals" | "walk" | "building" | "sparkles";
+export type AppIcon =
+  | "water"
+  | "pill"
+  | "vitals"
+  | "walk"
+  | "building"
+  | "sparkles";
 
 export interface AppItem {
   slug: string;
@@ -28,14 +34,16 @@ export interface AppItem {
 
 export const apps: AppItem[] = [
   {
-    slug: "hydroflow",
-    name: "HydroFlow",
-    headline: "Water tracking that fits your day.",
-    subheadline: "A calm, animated iOS water tracker with gentle reminders, built with SwiftUI.",
+    slug: "mental-wellness",
+    name: "Mental-Wellness",
+    headline: "Healthy mental wellness practices.",
+    subheadline:
+      "A calm, animated iOS mental practice app, built with SwiftUI.",
     status: "upcoming",
     kind: "app-store",
     featured: true,
     platform: "iPhone",
+    image: "/images/apps/mental-wellness1.png",
     icon: "water",
     stack: ["SwiftUI", "Swift Charts"],
   },
@@ -55,7 +63,8 @@ export const apps: AppItem[] = [
     slug: "dailyvitals",
     name: "DailyVitals",
     headline: "Your daily health, in space.",
-    subheadline: "A visionOS dashboard that turns everyday vitals into a spatial view.",
+    subheadline:
+      "A visionOS dashboard that turns everyday vitals into a spatial view.",
     status: "coming-soon",
     kind: "app-store",
     featured: true,
@@ -67,7 +76,8 @@ export const apps: AppItem[] = [
     slug: "walktracker",
     name: "WalkTracker",
     headline: "Walk more, on your wrist.",
-    subheadline: "A watchOS walk-tracking project exploring movement and daily habits.",
+    subheadline:
+      "A watchOS walk-tracking project exploring movement and daily habits.",
     status: "upcoming",
     kind: "project",
     platform: "Apple Watch",
@@ -89,6 +99,10 @@ export const apps: AppItem[] = [
 ];
 
 export const featuredApps = apps.filter((a) => a.featured);
-export const appsShipped = apps.filter((a) => a.kind === "app-store" && a.status === "published").length;
-export const appsInProgress = apps.filter((a) => a.kind === "app-store" && a.status !== "published").length;
+export const appsShipped = apps.filter(
+  (a) => a.kind === "app-store" && a.status === "published",
+).length;
+export const appsInProgress = apps.filter(
+  (a) => a.kind === "app-store" && a.status !== "published",
+).length;
 export const projectsCount = apps.filter((a) => a.kind === "project").length;
