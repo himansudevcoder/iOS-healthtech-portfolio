@@ -11,8 +11,8 @@ export const site = {
   email: "himansudevcoder@gmail.com",
   location: "Bhubaneswar, India",
   // TODO: replace these with your real profile URLs
-  linkedin: "https://www.linkedin.com/in/your-linkedin-handle",
-  github: "https://github.com/your-github-handle",
+  linkedin: "https://www.linkedin.com/in/himansunaik",
+  github: "https://github.com/himansudevcoder",
   substack: "https://your-name.substack.com",
   // Put a photo in /public (for example /public/himansu.jpg) and set "/himansu.jpg". null shows the placeholder.
   photo: "/images/himansu-naik2.png" as string | null,

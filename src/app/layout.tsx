@@ -17,7 +17,14 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   icons: {
-    icon: "images/icon.png",
+    icon: [
+      {
+        url: "/images/icon.png",
+        type: "image/png",
+      },
+    ],
+    shortcut: "/images/icon.png",
+    apple: "/images/icon.png",
   },
   title: { default: site.title, template: `%s | ${site.name}` },
   description: site.description,
