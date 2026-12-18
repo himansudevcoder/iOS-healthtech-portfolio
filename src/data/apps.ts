@@ -26,6 +26,9 @@ export interface AppItem {
   platform: string;
   icon: AppIcon;
   image?: string; // e.g. "/apps/hydroflow.png" (put the file in /public/apps)
+  iconImage?: string; // square app icon (1024x1024) for the Apps page card, e.g. "/apps/hydroflow-icon.png"
+  demoUrl?: string; // optional middle button, e.g. a web version or TestFlight link
+  demoLabel?: string; // label for that button, default "Try it free"
   appStoreUrl?: string; // required for "Download" to be active
   learnMoreUrl?: string; // defaults to the on-site case study at /apps/<slug>
   githubUrl?: string;
@@ -43,7 +46,7 @@ export const apps: AppItem[] = [
     kind: "app-store",
     featured: true,
     platform: "iPhone",
-    image: "/images/apps/mental-wellness1.png",
+    image: "/images/apps/mentalwellnesshomeicon.png",
     icon: "water",
     stack: ["SwiftUI", "Swift Charts"],
   },
