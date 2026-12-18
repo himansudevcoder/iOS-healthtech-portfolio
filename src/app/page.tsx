@@ -56,7 +56,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section aria-labelledby="cta" className="bg-ink text-white">
+      <section aria-labelledby="cta" className="bg-blue-900 text-white">
         <div className="container flex flex-col items-start gap-6 py-16 md:flex-row md:items-center md:justify-between">
           <div>
             <h2 id="cta" className="max-w-xl text-3xl font-semibold tracking-tight">Building in health tech? Let&apos;s talk.</h2>
